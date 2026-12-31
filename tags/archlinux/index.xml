@@ -6,13 +6,15 @@
     <description>Recent content in ArchLinux on Semi-author-ized writer</description>
     <generator>Hugo</generator>
     <language>en-us</language>
+    <managingEditor>lj@ljwrites.blog (L.J. Lee)</managingEditor>
+    <webMaster>lj@ljwrites.blog (L.J. Lee)</webMaster>
     <copyright>CC BY-NC</copyright>
     <lastBuildDate>Thu, 16 Nov 2023 15:00:07 +0900</lastBuildDate>
     <atom:link href="http://ljwrites.blog/tags/archlinux/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Resolving Arch Linux 404 and Dependency Errors</title>
       <link>http://ljwrites.blog/posts/arch-linux-404-dependency/</link>
-      <pubDate>Mon, 12 Jul 2021 00:00:00 +0900</pubDate>
+      <pubDate>Mon, 12 Jul 2021 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/arch-linux-404-dependency/</guid>
       <description>Update the package database and manually resolve dependencies.</description>
       <content:encoded><![CDATA[<p>Hey Arch Linux user!</p>

@@ -6,13 +6,15 @@
     <description>Recent content in Kobo on Semi-author-ized writer</description>
     <generator>Hugo</generator>
     <language>en-us</language>
+    <managingEditor>lj@ljwrites.blog (L.J. Lee)</managingEditor>
+    <webMaster>lj@ljwrites.blog (L.J. Lee)</webMaster>
     <copyright>CC BY-NC</copyright>
     <lastBuildDate>Wed, 12 Nov 2025 00:46:25 +0900</lastBuildDate>
     <atom:link href="http://ljwrites.blog/tags/kobo/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How I removed DRM from Kobo books on Arch Linux</title>
       <link>http://ljwrites.blog/posts/kobo-drm-removal/</link>
-      <pubDate>Sun, 12 Jan 2025 00:00:00 +0900</pubDate>
+      <pubDate>Sun, 12 Jan 2025 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/kobo-drm-removal/</guid>
       <description>What works as of late October 2024.</description>
       <content:encoded><![CDATA[<p>(This post is an expansion of a thread originally posted to my <a href="https://writeout.ink/@ljwrites/113367150385436478">Mastodon writing account</a>)</p>

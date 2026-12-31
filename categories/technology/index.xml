@@ -6,13 +6,15 @@
     <description>Recent content in Technology on Semi-author-ized writer</description>
     <generator>Hugo</generator>
     <language>en-us</language>
+    <managingEditor>lj@ljwrites.blog (L.J. Lee)</managingEditor>
+    <webMaster>lj@ljwrites.blog (L.J. Lee)</webMaster>
     <copyright>CC BY-NC</copyright>
     <lastBuildDate>Wed, 12 Nov 2025 00:46:25 +0900</lastBuildDate>
     <atom:link href="http://ljwrites.blog/categories/technology/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How I removed DRM from Kobo books on Arch Linux</title>
       <link>http://ljwrites.blog/posts/kobo-drm-removal/</link>
-      <pubDate>Sun, 12 Jan 2025 00:00:00 +0900</pubDate>
+      <pubDate>Sun, 12 Jan 2025 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/kobo-drm-removal/</guid>
       <description>What works as of late October 2024.</description>
       <content:encoded><![CDATA[<p>(This post is an expansion of a thread originally posted to my <a href="https://writeout.ink/@ljwrites/113367150385436478">Mastodon writing account</a>)</p>
@@ -177,7 +179,7 @@ My decrypted books are also in local and remote locations through my usual backu
     <item>
       <title>Object storage on Mastodon with a Backblaze B2 bucket</title>
       <link>http://ljwrites.blog/posts/mastodon-b2/</link>
-      <pubDate>Sat, 10 Dec 2022 00:00:00 +0900</pubDate>
+      <pubDate>Sat, 10 Dec 2022 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/mastodon-b2/</guid>
       <description>Here&amp;rsquo;s how I set up a Backblaze B2 bucket with a local proxy for Mastodon object storage.</description>
       <content:encoded><![CDATA[<h2 id="a-little-background-and-why-b2">A little background &amp; why B2?</h2>
@@ -377,7 +379,7 @@ For now I have found a solution that works for my instance, and if this write-up
     <item>
       <title>Resolving Arch Linux 404 and Dependency Errors</title>
       <link>http://ljwrites.blog/posts/arch-linux-404-dependency/</link>
-      <pubDate>Mon, 12 Jul 2021 00:00:00 +0900</pubDate>
+      <pubDate>Mon, 12 Jul 2021 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/arch-linux-404-dependency/</guid>
       <description>Update the package database and manually resolve dependencies.</description>
       <content:encoded><![CDATA[<p>Hey Arch Linux user!</p>
@@ -428,7 +430,7 @@ If you want to keep going with Arch Linux, hopefully this post is helpful to you
     <item>
       <title>How I Got into Emacs</title>
       <link>http://ljwrites.blog/posts/how-i-got-into-emacs/</link>
-      <pubDate>Sat, 19 Jun 2021 00:00:00 +0900</pubDate>
+      <pubDate>Sat, 19 Jun 2021 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/how-i-got-into-emacs/</guid>
       <description>The true gift of Emacs may be the ability to make it your own in every sense.</description>
       <content:encoded><![CDATA[<p>From time to time I&rsquo;m asked, perhaps especially as a non-dev who uses Emacs every day, how I got into what is considered development software and one seen as esoteric and antiquated at that.
@@ -518,7 +520,7 @@ That may be the true gift of Emacs, the ability to make it your own in every sen
       <title>  Troubleshooting &#34;Unmanaged Device&#34; Network Connection Error
   </title>
       <link>http://ljwrites.blog/posts/troubleshoot-network/</link>
-      <pubDate>Tue, 15 Jun 2021 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 15 Jun 2021 00:00:00 +0000</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/troubleshoot-network/</guid>
       <description>Here&amp;rsquo;s how I solved it when there was an unmanaged device error with NetworkManager and systemd.</description>
       <content:encoded><![CDATA[<p>The computer wasn&rsquo;t connecting to the internet this morning with the nm-applet on the status bar saying network connections were unusable.
@@ -540,7 +542,7 @@ managed=true
     <item>
       <title>Mu4e Error in Process Sentinel: Mu Server Process Ended with Exit 1</title>
       <link>http://ljwrites.blog/posts/mu4e-mu-server-process-error/</link>
-      <pubDate>Tue, 15 Jun 2021 00:00:00 +0900</pubDate>
+      <pubDate>Tue, 15 Jun 2021 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/mu4e-mu-server-process-error/</guid>
       <description>Shutting down mu server turned out to be effective when mu4e wouldn&amp;rsquo;t start.</description>
       <content:encoded><![CDATA[<p>Because no upgrade goes unpunished, Mu4e was refusing to start up in Emacs, throwing an &ldquo;error in process sentinel: Mu server process ended with exit 1&rdquo; error.
@@ -555,7 +557,7 @@ Mu4e sprang right back up afterward, having grabbed control of the database back
     <item>
       <title>My Simple Directory Backup with a systemd Timer</title>
       <link>http://ljwrites.blog/posts/backup-systemd-timer/</link>
-      <pubDate>Sat, 29 May 2021 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 29 May 2021 00:00:00 +0000</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/backup-systemd-timer/</guid>
       <description>How I set up a systemd timer for regular automated backups of selected directories.</description>
       <content:encoded><![CDATA[<p>I put together an automatic hourly backup of selected directories using rsync and a systemd timer.

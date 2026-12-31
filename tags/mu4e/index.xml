@@ -6,13 +6,15 @@
     <description>Recent content in Mu4e on Semi-author-ized writer</description>
     <generator>Hugo</generator>
     <language>en-us</language>
+    <managingEditor>lj@ljwrites.blog (L.J. Lee)</managingEditor>
+    <webMaster>lj@ljwrites.blog (L.J. Lee)</webMaster>
     <copyright>CC BY-NC</copyright>
     <lastBuildDate>Tue, 15 Jun 2021 15:24:20 +0900</lastBuildDate>
     <atom:link href="http://ljwrites.blog/tags/mu4e/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mu4e Error in Process Sentinel: Mu Server Process Ended with Exit 1</title>
       <link>http://ljwrites.blog/posts/mu4e-mu-server-process-error/</link>
-      <pubDate>Tue, 15 Jun 2021 00:00:00 +0900</pubDate>
+      <pubDate>Tue, 15 Jun 2021 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/mu4e-mu-server-process-error/</guid>
       <description>Shutting down mu server turned out to be effective when mu4e wouldn&amp;rsquo;t start.</description>
       <content:encoded><![CDATA[<p>Because no upgrade goes unpunished, Mu4e was refusing to start up in Emacs, throwing an &ldquo;error in process sentinel: Mu server process ended with exit 1&rdquo; error.

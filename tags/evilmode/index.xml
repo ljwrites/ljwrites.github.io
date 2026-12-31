@@ -6,13 +6,15 @@
     <description>Recent content in EvilMode on Semi-author-ized writer</description>
     <generator>Hugo</generator>
     <language>en-us</language>
+    <managingEditor>lj@ljwrites.blog (L.J. Lee)</managingEditor>
+    <webMaster>lj@ljwrites.blog (L.J. Lee)</webMaster>
     <copyright>CC BY-NC</copyright>
     <lastBuildDate>Mon, 28 Oct 2024 20:45:46 +0900</lastBuildDate>
     <atom:link href="http://ljwrites.blog/tags/evilmode/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How I Got into Emacs</title>
       <link>http://ljwrites.blog/posts/how-i-got-into-emacs/</link>
-      <pubDate>Sat, 19 Jun 2021 00:00:00 +0900</pubDate>
+      <pubDate>Sat, 19 Jun 2021 00:00:00 +0900</pubDate><author>lj@ljwrites.blog (L.J. Lee)</author>
       <guid>http://ljwrites.blog/posts/how-i-got-into-emacs/</guid>
       <description>The true gift of Emacs may be the ability to make it your own in every sense.</description>
       <content:encoded><![CDATA[<p>From time to time I&rsquo;m asked, perhaps especially as a non-dev who uses Emacs every day, how I got into what is considered development software and one seen as esoteric and antiquated at that.
