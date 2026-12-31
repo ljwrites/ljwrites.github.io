@@ -4,15 +4,15 @@
     <title>ArchLinux on Semi-author-ized writer</title>
     <link>http://ljwrites.blog/tags/archlinux/</link>
     <description>Recent content in ArchLinux on Semi-author-ized writer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>CC BY-NC</copyright>
-    <lastBuildDate>Mon, 12 Jul 2021 00:00:00 +0900</lastBuildDate><atom:link href="http://ljwrites.blog/tags/archlinux/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 16 Nov 2023 15:00:07 +0900</lastBuildDate>
+    <atom:link href="http://ljwrites.blog/tags/archlinux/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Resolving Arch Linux 404 and Dependency Errors</title>
       <link>http://ljwrites.blog/posts/arch-linux-404-dependency/</link>
       <pubDate>Mon, 12 Jul 2021 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/arch-linux-404-dependency/</guid>
       <description>Update the package database and manually resolve dependencies.</description>
       <content:encoded><![CDATA[<p>Hey Arch Linux user!</p>
@@ -24,7 +24,7 @@ That&rsquo;s where I was, to the point of almost ragequitting Arch altogether, b
 <h2 id="update-the-package-database">Update the package database</h2>
 <p>If you have your <code>mirrorlist</code> file arranged so the ones geographically closer to you are on top, it may be that you need to update your database.
 You might want to try updating your package database with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sy
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sy
 </span></span></code></pre></div><p>Or you could do a full system upgrade with <code>-Syu</code>, your choice.
 This landed me in dependency hell, though, see below, so I opted for just a database update this time around and it worked for me.</p>
 <p>The reason 404 errors are common in Arch, according to a forum post I saw, is that old packages are deleted on the servers.
@@ -33,13 +33,13 @@ Therefore, if your package database is outdated <code>pacman</code> will ask for
 <h2 id="the-next-level-dependency-hell">The next level: Dependency hell</h2>
 <p>After updating the database Arch finally seemed ready to start installing packages again, but this time I fell into the dread&hellip; dependency hell.
 It consisted of messages like this:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>:: poppler<span style="color:#f92672">(</span>21.07.0-1<span style="color:#f92672">)</span> 설치로 의존성 <span style="color:#e6db74">&#39;poppler=21.06.1&#39;</span><span style="color:#f92672">(</span>poppler-glib가 요구<span style="color:#f92672">)</span>가 깨집니다
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>:: poppler<span style="color:#f92672">(</span>21.07.0-1<span style="color:#f92672">)</span> 설치로 의존성 <span style="color:#e6db74">&#39;poppler=21.06.1&#39;</span><span style="color:#f92672">(</span>poppler-glib가 요구<span style="color:#f92672">)</span>가 깨집니다
 </span></span></code></pre></div><p>Which, translated into English, means that the package I was trying to install (kdenlive) required I upgrade <code>poppler</code> to version 21.07.0-1, which would break the dependency of <code>poppler-glib</code> on version 21.06.1.
 Evidenly this would ultimately lead to a dependency breakage of Gnu Image Manipulation Program via <code>gegl</code>&rsquo;s dependency on that specific version of <code>poppler-glib</code>.</p>
 <p>Running the install command with <code>--ignore poppler</code> didn&rsquo;t help, since pacman refused to install without the poppler upgrade.
 Nor did trying to install with <code>sudo pacman -Sdd kdenlive</code> help, since this resulted in kdenlive installing without any dependencies and the package simply did not work.</p>
 <p>So what I did was upgrade the offending dependency by itself, which was feasible in my case because there was just one, specifying a <code>-d</code> switch so the dependency version check was ignored:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sd poppler
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sd poppler
 </span></span></code></pre></div><p>When I tried the kdenlive installation again it worked, and luckily the Image Manipulation Program wasn&rsquo;t broken by the poppler upgrade.
 It very well could have been, though, since upgrades to dependencies do cause breakages.
 That&rsquo;s why dependency version checks exist in the first place.</p>
@@ -60,6 +60,5 @@ Besides, truly cutting-edge users don&rsquo;t find even Arch packages new enough
 If you want to keep going with Arch Linux, hopefully this post is helpful to you.</p>
 ]]></content:encoded>
     </item>
-    
   </channel>
 </rss>

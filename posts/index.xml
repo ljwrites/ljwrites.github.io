@@ -4,15 +4,15 @@
     <title>Posts on Semi-author-ized writer</title>
     <link>http://ljwrites.blog/posts/</link>
     <description>Recent content in Posts on Semi-author-ized writer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>CC BY-NC</copyright>
-    <lastBuildDate>Tue, 11 Nov 2025 00:00:00 +0900</lastBuildDate><atom:link href="http://ljwrites.blog/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 12 Nov 2025 00:46:25 +0900</lastBuildDate>
+    <atom:link href="http://ljwrites.blog/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sossang and Danji: 15th century Korean maidservants in love</title>
       <link>http://ljwrites.blog/posts/sossang-danji/</link>
       <pubDate>Sun, 08 Jun 2025 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/sossang-danji/</guid>
       <description>A record from the Annals of Sejong of a love disrupted between two enslaved women.</description>
       <content:encoded><![CDATA[<p>Note: This essay was originally <a href="https://www.alpennia.com/lhmp/lhmp-449-lee-2024-sossang-and-danji-15th-century-korean-maidservants-love">guest posted</a> on novelist, history blogger, and showrunner Heather Rose Jones&rsquo; Lesbian Historic Motif Project blog.
@@ -291,12 +291,10 @@ Perhaps these women were moved by a less lofty and more abiding power to be so c
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>How I removed DRM from Kobo books on Arch Linux</title>
       <link>http://ljwrites.blog/posts/kobo-drm-removal/</link>
       <pubDate>Sun, 12 Jan 2025 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/kobo-drm-removal/</guid>
       <description>What works as of late October 2024.</description>
       <content:encoded><![CDATA[<p>(This post is an expansion of a thread originally posted to my <a href="https://writeout.ink/@ljwrites/113367150385436478">Mastodon writing account</a>)</p>
@@ -322,43 +320,43 @@ Tutorials like this one are workarounds for a few and obviously do not scale lik
 I&rsquo;m not even sure why I&rsquo;m supposed to trick Wine into thinking it&rsquo;s on a 32-bit architecture, but it didn&rsquo;t work until I did.</p>
 <p>You can check your kernel architecture with <code>uname -a</code>.
 Here&rsquo;s my output:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ uname -a
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ uname -a
 </span></span><span style="display:flex;"><span>Linux arch 6.12.4-arch1-1 <span style="color:#f92672">[</span>hash<span style="color:#f92672">]</span> <span style="color:#ae81ff">1</span> SMP PREEMPT_DYNAMIC Mon, <span style="color:#ae81ff">09</span> Dec <span style="color:#ae81ff">2024</span> 14:31:57 +0000 x86_64 GNU/Linux
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>The <code>x86_64</code> part means it&rsquo;s a 64-bit architecture.
 Outputs such as <code>i386</code> and <code>i686</code> are 32-bit.</p>
 <p>Though I already had a Wine installation, I kept getting architecture-related errors so I uninstalled and reinstalled everything Wine-related:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -S wine
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -S wine
 </span></span><span style="display:flex;"><span>$ sudo pacman -S wine-gecko
 </span></span><span style="display:flex;"><span>$ sudo pacman -S wine-mono
 </span></span><span style="display:flex;"><span>$ sudo pacman -S lib32-gnutls
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>I then set environmental variables to get Wine working in 32-bit mode:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ export WINEPREFIX<span style="color:#f92672">=</span>~/.wine32
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ export WINEPREFIX<span style="color:#f92672">=</span>~/.wine32
 </span></span><span style="display:flex;"><span>$ export WINEPATH<span style="color:#f92672">=</span>~/.wine32
 </span></span><span style="display:flex;"><span>$ export WINEARCH<span style="color:#f92672">=</span>win32
 </span></span><span style="display:flex;"><span>$ wineboot -u
@@ -366,26 +364,26 @@ Outputs such as <code>i386</code> and <code>i686</code> are 32-bit.</p>
 </div>
 </div><p>(<code>.wine32</code> is just a random blank directory I created under my home directory because the default .wine directory is 64-bit and was giving me errors.)</p>
 <p>Since environmental variables exported from the terminal will only last for that session, I also put the following lines in <code>~/.bashrc</code> to make the variables persistent:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>export WINEPREFIX<span style="color:#f92672">=</span>~/.wine32
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>export WINEPREFIX<span style="color:#f92672">=</span>~/.wine32
 </span></span><span style="display:flex;"><span>export WINEPATH<span style="color:#f92672">=</span>~/.wine32
 </span></span><span style="display:flex;"><span>export WINEARCH<span style="color:#f92672">=</span>win32
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>Originally I had <code>$WINEPREFIX</code> set to a <code>prefix</code> subdirectory under <code>~/.wine32</code> as seen below, per advice I saw on a forum, but for me it worked either way.
 If the above <code>$WINEPREFIX</code> does not work, maybe having it point to a subdirectory will, like so:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>export WINEPREFIX<span style="color:#f92672">=</span>~/.wine32/prefix
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>export WINEPREFIX<span style="color:#f92672">=</span>~/.wine32/prefix
 </span></span></code></pre></td></tr></table>
 </div>
 </div><h2 id="install-kobo-desktop-edition-through-wine">Install Kobo Desktop Edition through Wine</h2>
@@ -394,42 +392,42 @@ If the above <code>$WINEPREFIX</code> does not work, maybe having it point to a 
 <del>Because nothing can ever be easy, the download button reached through <a href="https://kobosetup.com">https://kobosetup.com</a> didn&rsquo;t work for me and I had to search the button text (&ldquo;Download now&rdquo;) in the page source and then the id of that button for the href attribute.</del>
 <del>As of the date of this blog post (January 12, 2025) the direct link to the file is <a href="https://cdn.kobo.com/downloads/desktop/kobodesktop/kobosetup.exe">https://cdn.kobo.com/downloads/desktop/kobodesktop/kobosetup.exe</a> , but that may change in the future.</del></p>
 <p>I then executed the file through Wine:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ wine ~/Download/kobosetup.exe
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ wine ~/Download/kobosetup.exe
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>The output stalled so I assumed it didn&rsquo;t work, but when I navigated to the directory manually I found the installation and ran the executable:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ wine ~/.wine32/drive_c/Program<span style="color:#ae81ff">\ </span>Files/Kobo/Kobo.exe
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ wine ~/.wine32/drive_c/Program<span style="color:#ae81ff">\ </span>Files/Kobo/Kobo.exe
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>As a convenience function I also put a shorthand alias in my <code>~/.bashrc</code> to open Kobo Desktop Edition with a simple command, in my case <code>kobo</code>.</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>alias kobo<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;wine ~/.wine32/drive_c/Program\ Files/Kobo/Kobo.exe&#39;</span>
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>alias kobo<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;wine ~/.wine32/drive_c/Program\ Files/Kobo/Kobo.exe&#39;</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>I logged into my account on the Kobo Desktop Edition app and downloaded all the books in my library.
 The app should be shut down before the next step, which is the actual de-DRM process using the Obok plugin.</p>
 <h2 id="remove-drm-with-the-obok-plugin-on-calibre">Remove DRM with the Obok plugin on Calibre</h2>
 <p>I already had Calibre installed through the Arch Linux repository:</p>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -S calibre
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -S calibre
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>Obok is part of DeDRM Tools, available through the <a href="https://github.com/apprenticeharper/DeDRM_tools/releases/tag/v7.2.1">Github repo</a>.
@@ -458,12 +456,10 @@ My decrypted books are also in local and remote locations through my usual backu
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Why I wrote fanfic and why I stopped</title>
       <link>http://ljwrites.blog/posts/fanfic-writing-history/</link>
       <pubDate>Fri, 20 Sep 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/fanfic-writing-history/</guid>
       <description>Fanfic filled me up as a writer until it limited me.</description>
       <content:encoded><![CDATA[<h2 id="fanfic-a-memory-the-beginning-first-shot-fired">Fanfic, a Memory: The Beginning: First Shot Fired</h2>
@@ -537,12 +533,10 @@ I am deeply content with where I have drifted to and looking forward to what com
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Review of The Lantern and the Night Moths for Exchanges</title>
       <link>http://ljwrites.blog/posts/lantern-review-exchanges/</link>
       <pubDate>Mon, 05 Aug 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/lantern-review-exchanges/</guid>
       <description>My review of The Lantern and the Night Moths for Exchanges, a journal of literary translation.</description>
       <content:encoded><![CDATA[<p>I was delighted to work with <a href="https://exchanges.uiowa.edu/">Exchanges</a>, the University of Iowa&rsquo;s literary translation journal, to publish a long-form review of The Lantern and the Night Moths (Invisible Publishing, 2024), Yilin Wang&rsquo;s collection of translated modern Chinese poetry and essays.
@@ -641,12 +635,10 @@ In this time, the words that Wang imagines Dai Wangshu speaking across the expan
 Her short story about palace espionage, romance, and queer community in 18th century Korea is coming out this year on the Lesbian Historic Motif Podcast.</em></p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Records of homosexuality in premodern Korea</title>
       <link>http://ljwrites.blog/posts/queer-premodern-korea/</link>
       <pubDate>Thu, 01 Aug 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/queer-premodern-korea/</guid>
       <description>Who could their emulation of / the courtly love infringe?</description>
       <content:encoded><![CDATA[<p>This post is a compilation and summary of accounts from premodern Korea, defined here as largely pre-20th century, recording homosexual, gender-ambiguous/non-conforming, and otherwise queer experiences.
@@ -698,7 +690,7 @@ Yu Haeng-gan was said to be a power-hungry and arrogant man of little ability or
 Yu Haeng-gan was opposed to Mokjong making Prince Daeryang the royal heir, so much that Mokjong made the preparations a secret from his lover.
 There is speculation that Yu Chungjeong, another man that Yu Haeng-gan introduced to the king, was also a royal lover, but unlike with Yu Haeng-gan there is no direct record of a sexual relationship between Mokjong and Yu Chungjeong.
 Yu Haeng-gan was also killed during the rebellion that ended Mokjong&rsquo;s reign, while there is no record of Yu Chungjeong&rsquo;s death though he was recorded as being by Mokjong&rsquo;s side when the king was expelled from the palace prior to his death.</p>
-<p>Sources: <a href="https://encykorea.aks.ac.kr/Article/E0018693">Encyclopedia of Korean Culture entry</a>, <a href="https://db.history.go.kr/goryeo/itemLevelKrList.do?itemId=kr&amp;kingName=%EB%AA%A9%EC%A2%85(%E7%A9%86%E5%AE%97)&amp;types=r">Mokjong&rsquo;s entries in the History of Goryeo</a>, <a href="https://db.history.go.kr/goryeo/itemLevelKrList.do?itemId=kr&amp;parentId=kr_123r_0010_0020&amp;types=r">Yu Haeng-gan&rsquo;s entry in the book of lowly flatterers</a></p>
+<p>Sources: <a href="https://encykorea.aks.ac.kr/Article/E0018693">Encyclopedia of Korean Culture entry</a>, <a href="https://db.history.go.kr/goryeo/itemLevelKrList.do?itemId=kr&amp;kingName=%EB%AA%A9%EC%A2%85%28%E7%A9%86%E5%AE%97%29&amp;types=r">Mokjong&rsquo;s entries in the History of Goryeo</a>, <a href="https://db.history.go.kr/goryeo/itemLevelKrList.do?itemId=kr&amp;parentId=kr_123r_0010_0020&amp;types=r">Yu Haeng-gan&rsquo;s entry in the book of lowly flatterers</a></p>
 <h2 id="gonggong-the-enlightened--13th-century--the-monk-unmoved-by-feminine-temptations-falls-for-a-lovely-youth">Gonggong the Enlightened (13th century): The monk unmoved by feminine temptations falls for a lovely youth</h2>
 <p>Gonggong 空空 was the name taken by Great Yuga Master Gyeongjo, who was a monk in the Yuga tradition of Buddhism (originating from an order of monks who cultivated yoga practice) and rose to the rank of Threefold Great Master.
 A free spirit who loved the companionship of boys, he was also known as the Poet Monk for his aptitude with verse and the King of Dharma for his deep knowledge of Buddhist doctrine.
@@ -885,7 +877,7 @@ As it were, many doubted Wu&rsquo;s paternity and both Wu and his son Chang were
 It should be noted that a king having male lovers was not in itself problematic or unusual in the eyes of the history writers, but rather the shameful nature of some of these sexual acts together with the attempt to adulterate the royal line through cuckoldry.</p>
 <p>Sources: <a href="https://encykorea.aks.ac.kr/Article/E0004295">Encyclopedia of Korean Culture entry</a>,
 <a href="https://encykorea.aks.ac.kr/Article/E0012654">Princess Supreme Noguk&rsquo;s Encyclopedia of Korean Culture entry</a>,
-<a href="https://db.history.go.kr/goryeo/itemLevelKrList.do?itemId=kr&amp;kingName=%EA%B3%B5%EB%AF%BC%EC%99%95(%E6%81%AD%E6%84%8D%E7%8E%8B)&amp;occuredYear=1351&amp;occuredMon=10&amp;ictType=&amp;types=r">King Gongmin&rsquo;s section of the History of Goryeo</a>,
+<a href="https://db.history.go.kr/goryeo/itemLevelKrList.do?itemId=kr&amp;kingName=%EA%B3%B5%EB%AF%BC%EC%99%95%28%E6%81%AD%E6%84%8D%E7%8E%8B%29&amp;occuredYear=1351&amp;occuredMon=10&amp;ictType=&amp;types=r">King Gongmin&rsquo;s section of the History of Goryeo</a>,
 <a href="https://db.history.go.kr/goryeo/level.do?levelId=kr_043r_0020_0100_0010&amp;types=r">History of Goryeo description of the Jajewi&rsquo;s sexual misdeeds</a>,
 <a href="https://db.history.go.kr/goryeo/level.do?levelId=kr_124r_0010_0170_0010&amp;types=r">History of Goryeo describing Kim Heung-gyeong as the king&rsquo;s lover</a></p>
 <h2 id="sossang-and-danji--15th-century--enslaved-women-in-a-known-sexual-relationship">Sossang and Danji (15th century): Enslaved women in a known sexual relationship</h2>
@@ -943,8 +935,7 @@ Though this is not a case of consensual homosexual activity between women, it sh
 <p>Sources: Kang Moon-jong (2015),
 <a href="https://sillok.history.go.kr/id/kia_11306011_001">Allegations against Lady Bak</a></p>
 <h2 id="palace-attendants--15th-18th-centuries--complaints-and-alleged-punishments-of-female-homosexuality">Palace attendants (15th-18th centuries): Complaints and alleged punishments of female homosexuality</h2>
-<p><img loading="lazy" src="https://ljwrites.blog/img/history/palace-attendants.png" alt="A black-and-white group photograph of women posed before a building in long tops and skirts wearing headdresses."  />
-
+<p><img alt="A black-and-white group photograph of women posed before a building in long tops and skirts wearing headdresses." decoding="async" loading="lazy" src="https://ljwrites.blog/img/history/palace-attendants.png">
 Photograph from 1906 at the royal palace. <a href="http://contents.history.go.kr/front/km/view.do?levelId=km_023_0050_0030">Image source</a></p>
 <p>Palace attendants (內人, na&rsquo;in) and senior ladies (尙宮, sanggung) were a different class of women from the enslaved women who served at the palace, though in a broad sense they might all be called palace attendants (宮女 gungnyeo, 宮人 gung-in).
 In the narrow sense, palace attendants were not menial laborers of the palace but professional assistants, craftswomen, and cooks who had their own maidservants.
@@ -1011,12 +1002,10 @@ If queerness can threaten and dismantle kingdoms, what are the other possibiliti
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>[Review] The Lantern and the Night Moths</title>
       <link>http://ljwrites.blog/posts/lantern-night-moths-review/</link>
       <pubDate>Fri, 19 Jul 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/lantern-night-moths-review/</guid>
       <description>A remarkable new collection of translated Chinese poetry and original essays by the translator.</description>
       <content:encoded><![CDATA[<p>Note: I have received an advance copy of The Lantern and the Night Moths to write a review for Exchanges now <a href="https://exchanges.uiowa.edu/reviews-1-1-1">available on their website</a> and <a href="https://ljwrites.blog/posts/lantern-review-exchanges/">reproduced on this site</a>, but have also pre-ordered it on my own since.
@@ -1041,12 +1030,10 @@ Dai Wangshu, a seasoned flyer between worlds of thought and language, casually m
 <em>The Lantern and the Night Moths</em> is both a literary treat and a clarion call that contains multitudes in a slim volume, a celebration, mourning, and hopeful anticipation of what has been and might yet be.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Starting–and staying–small with housecleaning</title>
       <link>http://ljwrites.blog/posts/small-cleaning/</link>
       <pubDate>Thu, 18 Jul 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/small-cleaning/</guid>
       <description>On doing better and stressing less about the house with small, unambitious habits</description>
       <content:encoded><![CDATA[<p>I&rsquo;m not really good about keeping a tip-top house, and chances are I never will be.
@@ -1084,12 +1071,10 @@ It&rsquo;ll be okay.
 Never perfect, but okay.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>The Crimes of the Cat (責猫)</title>
       <link>http://ljwrites.blog/posts/cat-crimes/</link>
       <pubDate>Tue, 16 Jul 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/cat-crimes/</guid>
       <description>Whose dereliction is it, pray / that mice run mad and wild?</description>
       <content:encoded><![CDATA[<p>This is an edited version of a translation I posted to the fedi on <a href="https://rage.love/@ljwrites/105146731777875030">November 3, 2020</a>.</p>
@@ -1117,12 +1102,10 @@ and boldly go afield.<br /></p>
 </ul>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>[Review] Sad Sacked by Liz Alterman</title>
       <link>http://ljwrites.blog/posts/sad-sacked-review/</link>
       <pubDate>Mon, 01 Jul 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/sad-sacked-review/</guid>
       <description>This memoir of a middle-class family&amp;rsquo;s brush with unemployment was funny and vivid in parts, but ultimately unsatisfying.</description>
       <content:encoded><![CDATA[<figure>
@@ -1161,12 +1144,10 @@ Maybe that&rsquo;s appropriate for an ending that may read on the surface as hap
 This lack of imagination, this beaten-down acquiescence to social pressure, may be the most sadsack thing about Sad Sacked.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Overthinking the Schwarzschild Defence</title>
       <link>http://ljwrites.blog/posts/overthinking-black-hole/</link>
       <pubDate>Sun, 07 Apr 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/overthinking-black-hole/</guid>
       <description>Fact-checking the 2023 short story The Schwarzschild Defence because I am a killjoy.</description>
       <content:encoded><![CDATA[<p>This post was adapted from a <a href="https://writeout.ink/@ljwrites/109724660651747328">Mastodon post</a> I wrote on January 21, 2023.</p>
@@ -1222,12 +1203,10 @@ That&rsquo;s another thing about fiction, that it&rsquo;s roomy enough for diffe
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>The Dragon&#39;s Son Defeats the God of Plague</title>
       <link>http://ljwrites.blog/posts/cheoyong-story/</link>
       <pubDate>Sat, 18 Nov 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/cheoyong-story/</guid>
       <description>Before Koreans knew smallpox as a virus, we knew her as a god.</description>
       <content:encoded><![CDATA[<p>Note: This essay in earlier form was originally posted in 2020 to the now-defunct history.expert, during the early days of the COVID-19 pandemic.</p>
@@ -1294,8 +1273,7 @@ It is an intriguing possibility that exchange between the Korean Peninsula and t
 <p>The accounts of Cheoyong’s appearance before the king are suggestive as well.
 The fact that he and his family rose out of the sea could be a mythologized rendition of their seafaring, while their strange appearance and clothing astonished the Korean onlookers and caused them to call the strangers “spirits of the sea.”
 More specifically, Cheoyong was said to have deep-set eyes and a prominent nose, features that have been preserved in an exaggerated form in his portraiture and the mask performers wear for his dance.</p>
-<p><img loading="lazy" src="https://ljwrites.blog/img/history/cheoyong-mask.jpg" alt="A dancer in a mask representing Cheoyong. The dark-faced mask smiles wide. Its rugged features include deep-set eyes, prominent nose and cheekbones, and facial hair."  />
-
+<p><img alt="A dancer in a mask representing Cheoyong. The dark-faced mask smiles wide. Its rugged features include deep-set eyes, prominent nose and cheekbones, and facial hair." decoding="async" loading="lazy" src="https://ljwrites.blog/img/history/cheoyong-mask.jpg">
 A performance of Cheoyong&rsquo;s dance in his mask. <a href="https://mnews.imaeil.com/page/view/2017071400510727189">Source</a></p>
 <p>The Islamic world also had some of the most advanced medical knowledge in the world at this time, building on the preserved knowledge from the classical world and adding to it with innovation and observation.
 The year 879 when Cheoyong was said to have come from the sea was early in the career of Muhammad ibn Zakariya al-Razi (854-925), a Persian doctor and polymath who wrote a pioneering book on smallpox and measles.</p>
@@ -1315,12 +1293,10 @@ Wouldn’t such beautiful conduct move even the fearsome god of plague?</p>
 <p><strong>Silla-Middle East relations:</strong> Muhammad Kansu/Jeong Su-il (1990). <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&amp;control_no=9cf60bc0c8f6a383&amp;keyword=%EC%8B%A0%EB%9D%BC%20%EC%95%84%EB%9E%8D%EC%A0%9C%EA%B5%AD">The History of Relations Between Silla and Arab Muslim Countries</a>. Ph.D. thesis for the History Department of Dankook University.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Delightful Spring Night Rain</title>
       <link>http://ljwrites.blog/posts/delightful-spring-night-rain/</link>
       <pubDate>Wed, 25 Jan 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/delightful-spring-night-rain/</guid>
       <description>It trails the wind, comes stealing in at night / Bedews all things with thin and soundless threads.</description>
       <content:encoded><![CDATA[<p>春夜喜雨 (Delightful Spring Night Rain)</p>
@@ -1357,12 +1333,10 @@ On Citadel of Silk<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="d
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>We Part as Friends</title>
       <link>http://ljwrites.blog/posts/we-part-as-friends-translation/</link>
       <pubDate>Wed, 18 Jan 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/we-part-as-friends-translation/</guid>
       <description>When on this ground we once do say farewell, / Alone, far-flung, we&amp;rsquo;ll tread a thousand miles.</description>
       <content:encoded><![CDATA[<p>送友人 (We Part as Friends)</p>
@@ -1390,12 +1364,10 @@ I was inspired by Zoë C.&rsquo;s translation of the same poem, <a href="https:/
 Whereas I, as always, prefer classical iambic metre for classical poetry and use it to build up to big, dramatic emotions.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Crystal stream from verdant mount</title>
       <link>http://ljwrites.blog/posts/crystal-stream-verdant-mount/</link>
       <pubDate>Sat, 07 Jan 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/crystal-stream-verdant-mount/</guid>
       <description>Translation of a famous sijo from Chosun-era poet Hwang Jinyi</description>
       <content:encoded><![CDATA[<p>Originally posted to the fedi on <a href="https://rage.love/web/statuses/107002808081339831">September 27, 2021</a>.
@@ -1417,12 +1389,10 @@ David McCann&rsquo;s <a href="https://www.youtube.com/watch?v=0zea3P4s-lM&amp;t=
 <p>&mdash; Hwang Jinyi (1506-1567), poet, artist, performer and courtesan.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Writing year in review: My 2022 writing habit on Emacs</title>
       <link>http://ljwrites.blog/posts/2022-writing-review/</link>
       <pubDate>Tue, 03 Jan 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/2022-writing-review/</guid>
       <description>What is most meaningful to me about my writing habit is that the dream of writing this story is no longer a dream, but my waking reality.</description>
       <content:encoded><![CDATA[<p>My New Year&rsquo;s resolution for 2022 was to write 300 words every day on the first draft of my big fiction project.
@@ -1492,12 +1462,10 @@ I know I am moving toward the endpoint, steadily if slowly.
 Once I get there, I will know the key was the momentum of consistent habit.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Object storage on Mastodon with a Backblaze B2 bucket</title>
       <link>http://ljwrites.blog/posts/mastodon-b2/</link>
       <pubDate>Sat, 10 Dec 2022 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/mastodon-b2/</guid>
       <description>Here&amp;rsquo;s how I set up a Backblaze B2 bucket with a local proxy for Mastodon object storage.</description>
       <content:encoded><![CDATA[<h2 id="a-little-background-and-why-b2">A little background &amp; why B2?</h2>
@@ -1532,7 +1500,7 @@ Master application keys are <a href="https://kb.msp360.com/cloud-vendors/backbla
 If every request were to go directly to your bucket your traffic meter could climb rapidly and cost you more money than it has to.
 I modeled my nginx configuration for this on <a href="https://thomas-leister.de/en/mastodon-s3-media-storage/">a configuration for a different S3-compatible service</a>, and followed the directions in the <a href="https://docs.joinmastodon.org/admin/optional/object-storage-proxy/">Mastodon documentation</a> on configuring the proxy.</p>
 <p>Here&rsquo;s what my configuration, anonymized to <code>/etc/nginx/sites-available/files.example.com</code>, looks like:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>    proxy_cache_path   /tmp/nginx-cache-instance-media levels<span style="color:#f92672">=</span>1:2 keys_zone<span style="color:#f92672">=</span>s3_cache:10m max_size<span style="color:#f92672">=</span>10g
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>    proxy_cache_path   /tmp/nginx-cache-instance-media levels<span style="color:#f92672">=</span>1:2 keys_zone<span style="color:#f92672">=</span>s3_cache:10m max_size<span style="color:#f92672">=</span>10g
 </span></span><span style="display:flex;"><span>    inactive<span style="color:#f92672">=</span>48h use_temp_path<span style="color:#f92672">=</span>off;
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    server <span style="color:#f92672">{</span>
@@ -1599,10 +1567,10 @@ I modeled my nginx configuration for this on <a href="https://thomas-leister.de/
 </span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
 </span></span></code></pre></div><p>The specific addresses and names should be customized to your desired settings, as marked in the configuration text.</p>
 <p>When the configuration file is written to your satisfaction, save it and symlink it from <code>/etc/nginx/sites-enabled</code>, and reload nginx by running (with <code>sudo</code> if you are not the <code>root</code> user here):</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ln -s /etc/nginx/sites-available/files.example.com /etc/nginx/sites-enabled/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ln -s /etc/nginx/sites-available/files.example.com /etc/nginx/sites-enabled/
 </span></span><span style="display:flex;"><span>systemctl reload nginx
 </span></span></code></pre></div><p>Then get a SSL certificate for the domain, as seen in the Mastodon documentation.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>certbot --nginx -d files.example.com
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>certbot --nginx -d files.example.com
 </span></span><span style="display:flex;"><span>systemctl reload nginx
 </span></span></code></pre></div><p>This was the main place I diverged from the configuration posted on the thomas-leister.de website, by the way:
 I use port 443 for an encrypted connection per the Mastodon documentation rather than 80 for an unencrypted one like Thomas Leister did, mainly because the unencrypted connection broke all the images on my instance lol.</p>
@@ -1612,34 +1580,34 @@ There are several different tools to achieve this, and if you already use an S3-
 Just be aware that you&rsquo;ll need to use an S3-compatible <strong>non</strong>-master B2 application key to authenticate it, as discussed.</p>
 <p>I used the official <code>b2</code> command line tool, since it&rsquo;s a simple binary and fairly easy to use.
 I downloaded b2 for Linux through the link on <a href="https://www.backblaze.com/b2/docs/quick_command_line.html">this page</a>, uploaded it to the <code>/home/mastodon/live</code> directory (though in hindsight its <code>bin</code> subdirectory would have been more fitting), changed the owner to the mastodon user with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo chown mastodon:mastodon b2-linux
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo chown mastodon:mastodon b2-linux
 </span></span></code></pre></div><p>Switched to the mastodon user:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo su - mastodon
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo su - mastodon
 </span></span></code></pre></div><p>Changed the file name to <code>b2</code> for simplicity&rsquo;s sake:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv b2-linux b2
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv b2-linux b2
 </span></span></code></pre></div><p>Also gave it execution permission.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>chmod +x b2
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>chmod +x b2
 </span></span></code></pre></div><p>I didn&rsquo;t mess with <code>$PATH</code> or anything like that, since this wasn&rsquo;t going to be an everyday operation.</p>
 <p>You can then create an authentication profile using the application key ID and application key pair generated in Step 1 above.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 authorize-account --profile my-instance $B2_Application_Key_ID $B2_Application_Key
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 authorize-account --profile my-instance $B2_Application_Key_ID $B2_Application_Key
 </span></span></code></pre></div><p>The variables <code>$B2_Application_Key_ID</code> and <code>$B2_Application_Key</code> should be replaced by the actual values, of course.
 Or you can actually define the variables I guess, but I didn&rsquo;t feel the need since authentication was a one-time thing and, once successful, the switch <code>--profile my-instance</code> is enough to authenticate all operations.</p>
 <p>After setting up the profile with <code>authorize-account</code> you can use some short, harmless command like list-buckets to test whether authentication works:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 list-buckets --profile my-instance
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 list-buckets --profile my-instance
 </span></span></code></pre></div><p>Or maybe try uploading a small file or something.
 The <code>--help</code> switch is helpful for figuring out the commands and syntax, or simply running b2 without any arguments will also bring up the help options.</p>
 <p>Once authentication is confirmed to work, sync the <code>public/system</code> directory to the remote b2 bucket using the <code>sync</code> command.
 If you haven&rsquo;t already, it&rsquo;s a good idea to run some <a href="https://docs.joinmastodon.org/admin/tootctl/#media-remove">media cleanup commands</a> to minimize the amount of files to upload to the bucket.
 Here are the ones I used, from <code>/home/mastodon/bin</code>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>  ./tootctl media remove --days <span style="color:#ae81ff">1</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>  ./tootctl media remove --days <span style="color:#ae81ff">1</span>
 </span></span><span style="display:flex;"><span>./tootctl media remove --prune-profiles
 </span></span><span style="display:flex;"><span>./tootctl media remove --remove-headers
 </span></span></code></pre></div><p>When you are ready to start moving the files, assuming the command is run from the <code>/home/mastodon/live</code> directory:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 sync --profile my-instance ./public/system/ b2://my-instance-media/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 sync --profile my-instance ./public/system/ b2://my-instance-media/
 </span></span></code></pre></div><p>You can read more about  <a href="https://b2-command-line-tool.readthedocs.io/en/master/subcommands/sync.html">b2&rsquo;s sync command options</a>, but I found the default options satisfactory.</p>
 <h2 id="step-4-mastodon-configuration">Step 4: Mastodon configuration</h2>
 <p>My Mastodon configuration in <code>live/.env.production</code> to enable the object storage looks something like this:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>S3_ENABLED<span style="color:#f92672">=</span>true
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>S3_ENABLED<span style="color:#f92672">=</span>true
 </span></span><span style="display:flex;"><span>S3_PROTOCOL<span style="color:#f92672">=</span>https
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># EVERYTHING BELOW THIS POINT SHOULD BE CUSTOMIZED</span>
 </span></span><span style="display:flex;"><span>S3_BUCKET<span style="color:#f92672">=</span>my-instance-media
@@ -1653,7 +1621,7 @@ Here are the ones I used, from <code>/home/mastodon/bin</code>:</p>
 For me that was the final hurdle to getting the setup to work.</p>
 <p>Switch to admin or some other user with <code>sudo</code> power.
 From the mastodon user, it just takes an <code>exit</code> command in my case. Restart the Mastodon processes:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl restart mastodon-*.service
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl restart mastodon-*.service
 </span></span></code></pre></div><p>Check if the instance works normally.
 If it&rsquo;s down, the API call to Backblaze storage may be failing and the key id and application key values should be double-checked.</p>
 <h2 id="step-5-check-if-object-storage-is-working">Step 5: Check if object storage is working</h2>
@@ -1665,12 +1633,12 @@ This was why I set the <code>keepalive_timeout</code> value to 60 rather than 30
 <p>Though Mastodon will be uploading new media to the remote bucket and requesting it remotely, for preexisting media files it will look to the local <code>public/system</code> directory first.
 This can make it harder to tell if the bucket setup is working or it&rsquo;s just the local storage doing the work, so if you&rsquo;re impatient you can get rid of that directory to force the instance to load everything from the bucket instead.
 From <code>/home/mastodon/live/public</code> you can run:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv system/ system_/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv system/ system_/
 </span></span></code></pre></div><p>to change the name of the <code>system</code> directory without immediately deleting everything in it.</p>
 <p>You can&rsquo;t simply leave <code>public/system</code> missing, though, if you want to keep the nginx proxy settings as they are.
 Guess who found out the hard way this will crash the instance&hellip; :&rsquo;)
 Instead, create a new empty <code>system</code> directory so the setting will have somewhere to look to and not throw an error.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mkdir system
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mkdir system
 </span></span></code></pre></div><p>If the media still loads properly after this, and new media is fetched and uploaded, it means the setup is working.
 Yay!</p>
 <h2 id="cleanup-afterwork-and-thoughts">Cleanup, afterwork and thoughts</h2>
@@ -1694,12 +1662,10 @@ For now I have found a solution that works for my instance, and if this write-up
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>How NaNoWriMo Broke me, and What I Learned from the Experience</title>
       <link>http://ljwrites.blog/posts/nanowrimo-experience/</link>
       <pubDate>Sat, 29 Oct 2022 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/nanowrimo-experience/</guid>
       <description>I crashed and burned on overachieving NaNoWriMo, but learned some valuable lessons from the experience.</description>
       <content:encoded><![CDATA[<h2 id="intro-or-tl-dr">Intro, or TL; DR</h2>
@@ -1753,12 +1719,10 @@ Actually acting on this realization would take more time and effort, and is a st
 I&rsquo;ll be cheering from the sidelines, continuing in my own way and at my own pace.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>The Ballad of Mulan</title>
       <link>http://ljwrites.blog/posts/ballad-of-mulan/</link>
       <pubDate>Sat, 22 Oct 2022 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/ballad-of-mulan/</guid>
       <description>The long, grim cloak of war do I cast off / The skirt of girlhood I put on with love.</description>
       <content:encoded><![CDATA[<p>Originally posted <a href="https://rage.love/@ljwrites/104828995995274477">on Mastodon</a> on September 8, 2020.</p>
@@ -1870,12 +1834,10 @@ Female or male am I, can you decide?"<br />
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>The Heroine of the Game Carto Is Nonspeaking (and It&#39;s Totally Cool)</title>
       <link>http://ljwrites.blog/posts/carto-game-nonspeaking/</link>
       <pubDate>Sat, 21 May 2022 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/carto-game-nonspeaking/</guid>
       <description>The heroine of the indie game Carto is a nonspeaking girl, and it&amp;rsquo;s neither tragic nor remarkable.</description>
       <content:encoded><![CDATA[<p>I had a lot of fun playing the indie game <em>Carto</em> (2020), an innovative and enjoyable puzzle game where you put map pieces together, changing in-game reality itself to overcome obstacles and help reunite our heroine Carto and her grandmother.
@@ -1948,12 +1910,10 @@ It&rsquo;s fun and a little different, like Carto herself.</p>
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Resolving Arch Linux 404 and Dependency Errors</title>
       <link>http://ljwrites.blog/posts/arch-linux-404-dependency/</link>
       <pubDate>Mon, 12 Jul 2021 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/arch-linux-404-dependency/</guid>
       <description>Update the package database and manually resolve dependencies.</description>
       <content:encoded><![CDATA[<p>Hey Arch Linux user!</p>
@@ -1965,7 +1925,7 @@ That&rsquo;s where I was, to the point of almost ragequitting Arch altogether, b
 <h2 id="update-the-package-database">Update the package database</h2>
 <p>If you have your <code>mirrorlist</code> file arranged so the ones geographically closer to you are on top, it may be that you need to update your database.
 You might want to try updating your package database with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sy
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sy
 </span></span></code></pre></div><p>Or you could do a full system upgrade with <code>-Syu</code>, your choice.
 This landed me in dependency hell, though, see below, so I opted for just a database update this time around and it worked for me.</p>
 <p>The reason 404 errors are common in Arch, according to a forum post I saw, is that old packages are deleted on the servers.
@@ -1974,13 +1934,13 @@ Therefore, if your package database is outdated <code>pacman</code> will ask for
 <h2 id="the-next-level-dependency-hell">The next level: Dependency hell</h2>
 <p>After updating the database Arch finally seemed ready to start installing packages again, but this time I fell into the dread&hellip; dependency hell.
 It consisted of messages like this:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>:: poppler<span style="color:#f92672">(</span>21.07.0-1<span style="color:#f92672">)</span> 설치로 의존성 <span style="color:#e6db74">&#39;poppler=21.06.1&#39;</span><span style="color:#f92672">(</span>poppler-glib가 요구<span style="color:#f92672">)</span>가 깨집니다
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>:: poppler<span style="color:#f92672">(</span>21.07.0-1<span style="color:#f92672">)</span> 설치로 의존성 <span style="color:#e6db74">&#39;poppler=21.06.1&#39;</span><span style="color:#f92672">(</span>poppler-glib가 요구<span style="color:#f92672">)</span>가 깨집니다
 </span></span></code></pre></div><p>Which, translated into English, means that the package I was trying to install (kdenlive) required I upgrade <code>poppler</code> to version 21.07.0-1, which would break the dependency of <code>poppler-glib</code> on version 21.06.1.
 Evidenly this would ultimately lead to a dependency breakage of Gnu Image Manipulation Program via <code>gegl</code>&rsquo;s dependency on that specific version of <code>poppler-glib</code>.</p>
 <p>Running the install command with <code>--ignore poppler</code> didn&rsquo;t help, since pacman refused to install without the poppler upgrade.
 Nor did trying to install with <code>sudo pacman -Sdd kdenlive</code> help, since this resulted in kdenlive installing without any dependencies and the package simply did not work.</p>
 <p>So what I did was upgrade the offending dependency by itself, which was feasible in my case because there was just one, specifying a <code>-d</code> switch so the dependency version check was ignored:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sd poppler
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ sudo pacman -Sd poppler
 </span></span></code></pre></div><p>When I tried the kdenlive installation again it worked, and luckily the Image Manipulation Program wasn&rsquo;t broken by the poppler upgrade.
 It very well could have been, though, since upgrades to dependencies do cause breakages.
 That&rsquo;s why dependency version checks exist in the first place.</p>
@@ -2001,6 +1961,5 @@ Besides, truly cutting-edge users don&rsquo;t find even Arch packages new enough
 If you want to keep going with Arch Linux, hopefully this post is helpful to you.</p>
 ]]></content:encoded>
     </item>
-    
   </channel>
 </rss>

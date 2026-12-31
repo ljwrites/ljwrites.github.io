@@ -4,15 +4,15 @@
     <title>Writing on Semi-author-ized writer</title>
     <link>http://ljwrites.blog/categories/writing/</link>
     <description>Recent content in Writing on Semi-author-ized writer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>CC BY-NC</copyright>
-    <lastBuildDate>Fri, 20 Sep 2024 00:00:00 +0900</lastBuildDate><atom:link href="http://ljwrites.blog/categories/writing/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 09 Nov 2024 00:16:49 +0900</lastBuildDate>
+    <atom:link href="http://ljwrites.blog/categories/writing/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Why I wrote fanfic and why I stopped</title>
       <link>http://ljwrites.blog/posts/fanfic-writing-history/</link>
       <pubDate>Fri, 20 Sep 2024 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/fanfic-writing-history/</guid>
       <description>Fanfic filled me up as a writer until it limited me.</description>
       <content:encoded><![CDATA[<h2 id="fanfic-a-memory-the-beginning-first-shot-fired">Fanfic, a Memory: The Beginning: First Shot Fired</h2>
@@ -86,12 +86,10 @@ I am deeply content with where I have drifted to and looking forward to what com
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Writing year in review: My 2022 writing habit on Emacs</title>
       <link>http://ljwrites.blog/posts/2022-writing-review/</link>
       <pubDate>Tue, 03 Jan 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/2022-writing-review/</guid>
       <description>What is most meaningful to me about my writing habit is that the dream of writing this story is no longer a dream, but my waking reality.</description>
       <content:encoded><![CDATA[<p>My New Year&rsquo;s resolution for 2022 was to write 300 words every day on the first draft of my big fiction project.
@@ -161,12 +159,10 @@ I know I am moving toward the endpoint, steadily if slowly.
 Once I get there, I will know the key was the momentum of consistent habit.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>How NaNoWriMo Broke me, and What I Learned from the Experience</title>
       <link>http://ljwrites.blog/posts/nanowrimo-experience/</link>
       <pubDate>Sat, 29 Oct 2022 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/nanowrimo-experience/</guid>
       <description>I crashed and burned on overachieving NaNoWriMo, but learned some valuable lessons from the experience.</description>
       <content:encoded><![CDATA[<h2 id="intro-or-tl-dr">Intro, or TL; DR</h2>
@@ -220,6 +216,5 @@ Actually acting on this realization would take more time and effort, and is a st
 I&rsquo;ll be cheering from the sidelines, continuing in my own way and at my own pace.</p>
 ]]></content:encoded>
     </item>
-    
   </channel>
 </rss>

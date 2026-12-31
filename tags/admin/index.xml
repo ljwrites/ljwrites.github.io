@@ -4,15 +4,15 @@
     <title>Admin on Semi-author-ized writer</title>
     <link>http://ljwrites.blog/tags/admin/</link>
     <description>Recent content in Admin on Semi-author-ized writer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>CC BY-NC</copyright>
-    <lastBuildDate>Sat, 10 Dec 2022 00:00:00 +0900</lastBuildDate><atom:link href="http://ljwrites.blog/tags/admin/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 07 Apr 2024 13:51:05 +0900</lastBuildDate>
+    <atom:link href="http://ljwrites.blog/tags/admin/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Object storage on Mastodon with a Backblaze B2 bucket</title>
       <link>http://ljwrites.blog/posts/mastodon-b2/</link>
       <pubDate>Sat, 10 Dec 2022 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/mastodon-b2/</guid>
       <description>Here&amp;rsquo;s how I set up a Backblaze B2 bucket with a local proxy for Mastodon object storage.</description>
       <content:encoded><![CDATA[<h2 id="a-little-background-and-why-b2">A little background &amp; why B2?</h2>
@@ -47,7 +47,7 @@ Master application keys are <a href="https://kb.msp360.com/cloud-vendors/backbla
 If every request were to go directly to your bucket your traffic meter could climb rapidly and cost you more money than it has to.
 I modeled my nginx configuration for this on <a href="https://thomas-leister.de/en/mastodon-s3-media-storage/">a configuration for a different S3-compatible service</a>, and followed the directions in the <a href="https://docs.joinmastodon.org/admin/optional/object-storage-proxy/">Mastodon documentation</a> on configuring the proxy.</p>
 <p>Here&rsquo;s what my configuration, anonymized to <code>/etc/nginx/sites-available/files.example.com</code>, looks like:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>    proxy_cache_path   /tmp/nginx-cache-instance-media levels<span style="color:#f92672">=</span>1:2 keys_zone<span style="color:#f92672">=</span>s3_cache:10m max_size<span style="color:#f92672">=</span>10g
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>    proxy_cache_path   /tmp/nginx-cache-instance-media levels<span style="color:#f92672">=</span>1:2 keys_zone<span style="color:#f92672">=</span>s3_cache:10m max_size<span style="color:#f92672">=</span>10g
 </span></span><span style="display:flex;"><span>    inactive<span style="color:#f92672">=</span>48h use_temp_path<span style="color:#f92672">=</span>off;
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    server <span style="color:#f92672">{</span>
@@ -114,10 +114,10 @@ I modeled my nginx configuration for this on <a href="https://thomas-leister.de/
 </span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
 </span></span></code></pre></div><p>The specific addresses and names should be customized to your desired settings, as marked in the configuration text.</p>
 <p>When the configuration file is written to your satisfaction, save it and symlink it from <code>/etc/nginx/sites-enabled</code>, and reload nginx by running (with <code>sudo</code> if you are not the <code>root</code> user here):</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ln -s /etc/nginx/sites-available/files.example.com /etc/nginx/sites-enabled/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ln -s /etc/nginx/sites-available/files.example.com /etc/nginx/sites-enabled/
 </span></span><span style="display:flex;"><span>systemctl reload nginx
 </span></span></code></pre></div><p>Then get a SSL certificate for the domain, as seen in the Mastodon documentation.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>certbot --nginx -d files.example.com
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>certbot --nginx -d files.example.com
 </span></span><span style="display:flex;"><span>systemctl reload nginx
 </span></span></code></pre></div><p>This was the main place I diverged from the configuration posted on the thomas-leister.de website, by the way:
 I use port 443 for an encrypted connection per the Mastodon documentation rather than 80 for an unencrypted one like Thomas Leister did, mainly because the unencrypted connection broke all the images on my instance lol.</p>
@@ -127,34 +127,34 @@ There are several different tools to achieve this, and if you already use an S3-
 Just be aware that you&rsquo;ll need to use an S3-compatible <strong>non</strong>-master B2 application key to authenticate it, as discussed.</p>
 <p>I used the official <code>b2</code> command line tool, since it&rsquo;s a simple binary and fairly easy to use.
 I downloaded b2 for Linux through the link on <a href="https://www.backblaze.com/b2/docs/quick_command_line.html">this page</a>, uploaded it to the <code>/home/mastodon/live</code> directory (though in hindsight its <code>bin</code> subdirectory would have been more fitting), changed the owner to the mastodon user with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo chown mastodon:mastodon b2-linux
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo chown mastodon:mastodon b2-linux
 </span></span></code></pre></div><p>Switched to the mastodon user:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo su - mastodon
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo su - mastodon
 </span></span></code></pre></div><p>Changed the file name to <code>b2</code> for simplicity&rsquo;s sake:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv b2-linux b2
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv b2-linux b2
 </span></span></code></pre></div><p>Also gave it execution permission.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>chmod +x b2
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>chmod +x b2
 </span></span></code></pre></div><p>I didn&rsquo;t mess with <code>$PATH</code> or anything like that, since this wasn&rsquo;t going to be an everyday operation.</p>
 <p>You can then create an authentication profile using the application key ID and application key pair generated in Step 1 above.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 authorize-account --profile my-instance $B2_Application_Key_ID $B2_Application_Key
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 authorize-account --profile my-instance $B2_Application_Key_ID $B2_Application_Key
 </span></span></code></pre></div><p>The variables <code>$B2_Application_Key_ID</code> and <code>$B2_Application_Key</code> should be replaced by the actual values, of course.
 Or you can actually define the variables I guess, but I didn&rsquo;t feel the need since authentication was a one-time thing and, once successful, the switch <code>--profile my-instance</code> is enough to authenticate all operations.</p>
 <p>After setting up the profile with <code>authorize-account</code> you can use some short, harmless command like list-buckets to test whether authentication works:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 list-buckets --profile my-instance
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 list-buckets --profile my-instance
 </span></span></code></pre></div><p>Or maybe try uploading a small file or something.
 The <code>--help</code> switch is helpful for figuring out the commands and syntax, or simply running b2 without any arguments will also bring up the help options.</p>
 <p>Once authentication is confirmed to work, sync the <code>public/system</code> directory to the remote b2 bucket using the <code>sync</code> command.
 If you haven&rsquo;t already, it&rsquo;s a good idea to run some <a href="https://docs.joinmastodon.org/admin/tootctl/#media-remove">media cleanup commands</a> to minimize the amount of files to upload to the bucket.
 Here are the ones I used, from <code>/home/mastodon/bin</code>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>  ./tootctl media remove --days <span style="color:#ae81ff">1</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>  ./tootctl media remove --days <span style="color:#ae81ff">1</span>
 </span></span><span style="display:flex;"><span>./tootctl media remove --prune-profiles
 </span></span><span style="display:flex;"><span>./tootctl media remove --remove-headers
 </span></span></code></pre></div><p>When you are ready to start moving the files, assuming the command is run from the <code>/home/mastodon/live</code> directory:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 sync --profile my-instance ./public/system/ b2://my-instance-media/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./b2 sync --profile my-instance ./public/system/ b2://my-instance-media/
 </span></span></code></pre></div><p>You can read more about  <a href="https://b2-command-line-tool.readthedocs.io/en/master/subcommands/sync.html">b2&rsquo;s sync command options</a>, but I found the default options satisfactory.</p>
 <h2 id="step-4-mastodon-configuration">Step 4: Mastodon configuration</h2>
 <p>My Mastodon configuration in <code>live/.env.production</code> to enable the object storage looks something like this:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>S3_ENABLED<span style="color:#f92672">=</span>true
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>S3_ENABLED<span style="color:#f92672">=</span>true
 </span></span><span style="display:flex;"><span>S3_PROTOCOL<span style="color:#f92672">=</span>https
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># EVERYTHING BELOW THIS POINT SHOULD BE CUSTOMIZED</span>
 </span></span><span style="display:flex;"><span>S3_BUCKET<span style="color:#f92672">=</span>my-instance-media
@@ -168,7 +168,7 @@ Here are the ones I used, from <code>/home/mastodon/bin</code>:</p>
 For me that was the final hurdle to getting the setup to work.</p>
 <p>Switch to admin or some other user with <code>sudo</code> power.
 From the mastodon user, it just takes an <code>exit</code> command in my case. Restart the Mastodon processes:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl restart mastodon-*.service
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl restart mastodon-*.service
 </span></span></code></pre></div><p>Check if the instance works normally.
 If it&rsquo;s down, the API call to Backblaze storage may be failing and the key id and application key values should be double-checked.</p>
 <h2 id="step-5-check-if-object-storage-is-working">Step 5: Check if object storage is working</h2>
@@ -180,12 +180,12 @@ This was why I set the <code>keepalive_timeout</code> value to 60 rather than 30
 <p>Though Mastodon will be uploading new media to the remote bucket and requesting it remotely, for preexisting media files it will look to the local <code>public/system</code> directory first.
 This can make it harder to tell if the bucket setup is working or it&rsquo;s just the local storage doing the work, so if you&rsquo;re impatient you can get rid of that directory to force the instance to load everything from the bucket instead.
 From <code>/home/mastodon/live/public</code> you can run:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv system/ system_/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mv system/ system_/
 </span></span></code></pre></div><p>to change the name of the <code>system</code> directory without immediately deleting everything in it.</p>
 <p>You can&rsquo;t simply leave <code>public/system</code> missing, though, if you want to keep the nginx proxy settings as they are.
 Guess who found out the hard way this will crash the instance&hellip; :&rsquo;)
 Instead, create a new empty <code>system</code> directory so the setting will have somewhere to look to and not throw an error.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mkdir system
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>mkdir system
 </span></span></code></pre></div><p>If the media still loads properly after this, and new media is fetched and uploaded, it means the setup is working.
 Yay!</p>
 <h2 id="cleanup-afterwork-and-thoughts">Cleanup, afterwork and thoughts</h2>
@@ -209,6 +209,5 @@ For now I have found a solution that works for my instance, and if this write-up
 </div>
 ]]></content:encoded>
     </item>
-    
   </channel>
 </rss>

@@ -4,15 +4,15 @@
     <title>Emacs on Semi-author-ized writer</title>
     <link>http://ljwrites.blog/tags/emacs/</link>
     <description>Recent content in Emacs on Semi-author-ized writer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>CC BY-NC</copyright>
-    <lastBuildDate>Tue, 03 Jan 2023 00:00:00 +0900</lastBuildDate><atom:link href="http://ljwrites.blog/tags/emacs/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 09 Nov 2024 00:16:49 +0900</lastBuildDate>
+    <atom:link href="http://ljwrites.blog/tags/emacs/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Writing year in review: My 2022 writing habit on Emacs</title>
       <link>http://ljwrites.blog/posts/2022-writing-review/</link>
       <pubDate>Tue, 03 Jan 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/2022-writing-review/</guid>
       <description>What is most meaningful to me about my writing habit is that the dream of writing this story is no longer a dream, but my waking reality.</description>
       <content:encoded><![CDATA[<p>My New Year&rsquo;s resolution for 2022 was to write 300 words every day on the first draft of my big fiction project.
@@ -82,12 +82,10 @@ I know I am moving toward the endpoint, steadily if slowly.
 Once I get there, I will know the key was the momentum of consistent habit.</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>How I Got into Emacs</title>
       <link>http://ljwrites.blog/posts/how-i-got-into-emacs/</link>
       <pubDate>Sat, 19 Jun 2021 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/how-i-got-into-emacs/</guid>
       <description>The true gift of Emacs may be the ability to make it your own in every sense.</description>
       <content:encoded><![CDATA[<p>From time to time I&rsquo;m asked, perhaps especially as a non-dev who uses Emacs every day, how I got into what is considered development software and one seen as esoteric and antiquated at that.
@@ -173,23 +171,20 @@ That may be the true gift of Emacs, the ability to make it your own in every sen
 <p>(This post was edited and updated on October 28, 2024.)</p>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Mu4e Error in Process Sentinel: Mu Server Process Ended with Exit 1</title>
       <link>http://ljwrites.blog/posts/mu4e-mu-server-process-error/</link>
       <pubDate>Tue, 15 Jun 2021 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/mu4e-mu-server-process-error/</guid>
       <description>Shutting down mu server turned out to be effective when mu4e wouldn&amp;rsquo;t start.</description>
       <content:encoded><![CDATA[<p>Because no upgrade goes unpunished, Mu4e was refusing to start up in Emacs, throwing an &ldquo;error in process sentinel: Mu server process ended with exit 1&rdquo; error.
 I couldn&rsquo;t find this exact error message online, but a look through posts about similar error messages revealed that complaints about the Mu server were often caused by the server still running.
 I took the advice in <a href="https://github.com/djcb/mu/issues/8">this Mu4e issue thread</a> and ran:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pkill -2 -u $UID mu
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pkill -2 -u $UID mu
 </span></span></code></pre></div><p>&hellip;exactly like that, without replacing the <code>$UID</code> with anything.
 Mu4e sprang right back up afterward, having grabbed control of the database back from the server process that had been running.</p>
 <p>Still waiting wearily for more troubles to happen, but in the meantime at least I can read emails again.</p>
 ]]></content:encoded>
     </item>
-    
   </channel>
 </rss>

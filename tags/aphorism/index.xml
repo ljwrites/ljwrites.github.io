@@ -4,15 +4,15 @@
     <title>Aphorism on Semi-author-ized writer</title>
     <link>http://ljwrites.blog/tags/aphorism/</link>
     <description>Recent content in Aphorism on Semi-author-ized writer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>CC BY-NC</copyright>
-    <lastBuildDate>Sun, 27 Jun 2021 00:00:00 +0900</lastBuildDate><atom:link href="http://ljwrites.blog/tags/aphorism/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 03 Mar 2025 17:55:49 +0900</lastBuildDate>
+    <atom:link href="http://ljwrites.blog/tags/aphorism/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>No True Dragon (非眞龍)</title>
       <link>http://ljwrites.blog/posts/no-true-dragon/</link>
       <pubDate>Sun, 27 Jun 2021 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/no-true-dragon/</guid>
       <description>The dragon that can be penned in is no true dragon.</description>
       <content:encoded><![CDATA[<div class="verse">
@@ -41,12 +41,10 @@ but can never affect the unfettered and unworldly man of virtue.<br /></p>
 </div>
 ]]></content:encoded>
     </item>
-    
     <item>
       <title>Wind Blows Through the Bamboo Sparse (風來疎竹)</title>
       <link>http://ljwrites.blog/posts/wind-bamboo-sparse/</link>
       <pubDate>Sun, 20 Jun 2021 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/wind-bamboo-sparse/</guid>
       <description>Though wind blows through the bamboo sparse / When it has passed the wood does not the sound retain.</description>
       <content:encoded><![CDATA[<div class="verse">
@@ -74,6 +72,5 @@ When it has passed the mind again must turn serene.<br /></p>
 </div>
 ]]></content:encoded>
     </item>
-    
   </channel>
 </rss>

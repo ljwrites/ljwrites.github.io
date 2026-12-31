@@ -4,15 +4,15 @@
     <title>OrgMode on Semi-author-ized writer</title>
     <link>http://ljwrites.blog/tags/orgmode/</link>
     <description>Recent content in OrgMode on Semi-author-ized writer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>CC BY-NC</copyright>
-    <lastBuildDate>Tue, 03 Jan 2023 00:00:00 +0900</lastBuildDate><atom:link href="http://ljwrites.blog/tags/orgmode/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 09 Nov 2024 00:16:49 +0900</lastBuildDate>
+    <atom:link href="http://ljwrites.blog/tags/orgmode/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Writing year in review: My 2022 writing habit on Emacs</title>
       <link>http://ljwrites.blog/posts/2022-writing-review/</link>
       <pubDate>Tue, 03 Jan 2023 00:00:00 +0900</pubDate>
-      
       <guid>http://ljwrites.blog/posts/2022-writing-review/</guid>
       <description>What is most meaningful to me about my writing habit is that the dream of writing this story is no longer a dream, but my waking reality.</description>
       <content:encoded><![CDATA[<p>My New Year&rsquo;s resolution for 2022 was to write 300 words every day on the first draft of my big fiction project.
@@ -82,6 +82,5 @@ I know I am moving toward the endpoint, steadily if slowly.
 Once I get there, I will know the key was the momentum of consistent habit.</p>
 ]]></content:encoded>
     </item>
-    
   </channel>
 </rss>
